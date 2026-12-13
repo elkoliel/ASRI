@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ASRI – Autonomous Attack Surface Intelligence & Risk Assessment Platform
 
 ## 1. Project Overview
